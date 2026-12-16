@@ -4,7 +4,6 @@
       "available": true,
       "checked_at": 1795266954,
       "showtimes": [
-        "05:45 PM",
         "08:50 PM"
       ]
     },
@@ -12,14 +11,13 @@
       "showtimes": [
         "08:20 PM"
       ],
-      "available": true,
-      "checked_at": 1797392365
+      "available": false,
+      "checked_at": 1797432752
     },
     "Dune: Part Three|20261218": {
       "showtimes": [
         "11:05 AM",
-        "05:20 PM",
-        "11:35 PM"
+        "05:20 PM"
       ],
       "available": true,
       "checked_at": 1797392369
@@ -29,10 +27,12 @@
       "available": true,
       "checked_at": 1797392380,
       "showtimes": [
+        "12:05 AM",
         "08:00 AM",
         "08:15 AM",
         "10:55 AM",
-        "11:10 AM"
+        "11:10 AM",
+        "05:10 PM"
       ]
     },
     "Avengers: Doomsday|20261218": {
