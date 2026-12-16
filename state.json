@@ -8,21 +8,41 @@
         "08:50 PM"
       ]
     },
-    "Dune: Part Three|20261217": {},
-    "Dune: Part Three|20261218": {},
+    "Dune: Part Three|20261217": {
+      "showtimes": [
+        "08:20 PM"
+      ],
+      "available": true,
+      "checked_at": 1797392365
+    },
+    "Dune: Part Three|20261218": {
+      "showtimes": [
+        "11:05 AM",
+        "05:20 PM",
+        "11:35 PM"
+      ],
+      "available": true,
+      "checked_at": 1797392369
+    },
     "Avengers: Doomsday|20261216": {},
     "Avengers: Doomsday|20261217": {
-      "available": false,
-      "checked_at": 1795288745,
+      "available": true,
+      "checked_at": 1797392380,
       "showtimes": [
-        "08:00 AM"
+        "08:00 AM",
+        "08:15 AM",
+        "10:55 AM",
+        "11:10 AM"
       ]
     },
     "Avengers: Doomsday|20261218": {
-      "available": false,
-      "checked_at": 1795288749,
+      "available": true,
+      "checked_at": 1797392384,
       "showtimes": [
-        "08:00 AM"
+        "08:00 AM",
+        "08:10 AM",
+        "10:55 AM",
+        "11:10 AM"
       ]
     }
   }
