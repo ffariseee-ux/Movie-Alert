@@ -17,7 +17,8 @@
     "Dune: Part Three|20261218": {
       "showtimes": [
         "11:05 AM",
-        "05:20 PM"
+        "05:20 PM",
+        "11:35 PM"
       ],
       "available": true,
       "checked_at": 1797392369
@@ -27,10 +28,6 @@
       "available": true,
       "checked_at": 1797392380,
       "showtimes": [
-        "08:15 AM",
-        "11:00 AM",
-        "11:10 AM",
-        "02:05 PM",
         "05:10 PM",
         "11:25 PM"
       ]
