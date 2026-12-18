@@ -16,7 +16,6 @@
     },
     "Dune: Part Three|20261218": {
       "showtimes": [
-        "11:05 AM",
         "05:20 PM",
         "11:35 PM"
       ],
@@ -32,8 +31,8 @@
       ]
     },
     "Avengers: Doomsday|20261218": {
-      "available": true,
-      "checked_at": 1797392384,
+      "available": false,
+      "checked_at": 1797583355,
       "showtimes": [
         "08:00 AM",
         "08:10 AM",
